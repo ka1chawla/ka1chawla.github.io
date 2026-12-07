@@ -1,0 +1,41 @@
+src/App.jsx
+  s_7fe99aeeb7c86a::t_6b58b9d479fea6 3-4,9-19,34,38,44-50,56-66
+src/Blogs.jsx
+  s_7fe99aeeb7c86a::t_15cb1bd5a1bff5 1-25
+docs/assets/index-Bsvn9-Ir.css
+  s_7fe99aeeb7c86a::t_0f2aea2b01807a 1
+docs/assets/index-CX-Z7Rc-.js
+  s_7fe99aeeb7c86a::t_0f2aea2b01807a 1-44
+docs/assets/n8nChat-gS96g8Ek.js
+  s_7fe99aeeb7c86a::t_0f2aea2b01807a 1
+src/blogs.js
+  s_7fe99aeeb7c86a::t_5bd824cf7f0206 1-3,5-14
+  s_7fe99aeeb7c86a::t_6e4a07d775636f 4
+src/BlogPost.jsx
+  s_7fe99aeeb7c86a::t_ba1d93f45e882a 1-30
+docs/index.html
+  s_7fe99aeeb7c86a::t_0f2aea2b01807a 13-14
+src/index.css
+  s_7fe99aeeb7c86a::t_0fb83976a72bc9 766-1000
+src/posts/SunOrientationPost.jsx
+  s_7fe99aeeb7c86a::t_f371a56227de42 33,40,62,67,72,77,82,98
+  s_7fe99aeeb7c86a::t_96f0d7c003b950 1-32,34-39,41-43,56-61,63-66,68-71,73-76,78-81,83-97,99-255
+  s_7fe99aeeb7c86a::t_56c44addde38ff 44-53,55
+  s_7fe99aeeb7c86a::t_d7d0eb5a6a3629 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b3a11573dfbbd2011133a2033654ab59fd71c910",
+  "prompts": {},
+  "sessions": {
+    "s_7fe99aeeb7c86a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6df2a45a-4200-4c17-85a9-d2e55bcd163a",
+        "model": "auto-smart"
+      },
+      "human_author": "kashish.chawla <kashish.chawla@telekom-digital.com>"
+    }
+  }
+}
