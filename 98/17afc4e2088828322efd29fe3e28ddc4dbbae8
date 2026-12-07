@@ -1,0 +1,23 @@
+docs/index.html
+  s_7fe99aeeb7c86a::t_65e9b96c822833 13
+docs/assets/index-fjYfclEX.js
+  s_7fe99aeeb7c86a::t_65e9b96c822833 1-44
+docs/assets/n8nChat-DnuJa_KS.js
+  s_7fe99aeeb7c86a::t_65e9b96c822833 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9817afc4e2088828322efd29fe3e28ddc4dbbae8",
+  "prompts": {},
+  "sessions": {
+    "s_7fe99aeeb7c86a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6df2a45a-4200-4c17-85a9-d2e55bcd163a",
+        "model": "auto-smart"
+      },
+      "human_author": "kashish.chawla <kashish.chawla@telekom-digital.com>"
+    }
+  }
+}
